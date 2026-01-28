@@ -1,0 +1,11 @@
+<svg version="2.0"
+     width="300" height="180"
+     xmlns="http://www.w3.org/2000/svg">
+    <g key="frame">
+      <rect class="node" x="0" y="0" width="300" fill="#AFFFAF" height="200" stroke="grey" />
+      <g class="card-icon">
+        <path fill="none" stroke="grey" stroke-width="3" d="M230 20 l -15 20 15 20 M260 20 l 15 20 l -15 20" />
+        <path fill="none" stroke="grey" stroke-width="2" stroke-dasharray="4" d="M220 40 h50" />
+      </g>
+    </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg version="2.0"
+  width="300" height="180"
+  xmlns="http://www.w3.org/2000/svg">
+    <g key="frame">
+      <path d="M0 15 l 15 -15 h 270 l 15 15 v 150 l -15 15 h -270 l -15 -15 v -150" fill="#CCCCFF" stroke="grey" />
+      <g class="card-icon">
+        <path fill="none" stroke="grey" d="M230 25 q 25 -8 50 0 q 8 20 0 40 q -25 8 -50 0 q -8 -20 0 -40" stroke-width="2" />
+        <circle cx="255" cy="55" r="4" fill="black" stroke="none" />
+        <path d="M253 49 l-3 -20 h10 l -3 20 h -4" fill="black" stroke="none" />
+      </g>
+    </g>
+</svg>

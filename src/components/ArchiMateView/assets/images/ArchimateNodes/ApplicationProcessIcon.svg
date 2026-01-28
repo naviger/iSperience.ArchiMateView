@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="50" viewBox="218 20 65 40">
+  <g class="card-icon">
+            <path stroke="grey" fill="none" d="M220 30 h 40 v-10 l20 20 l -20 20 v-10 h -40 v-20" stroke-width="2" />
+        </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg version="2.0"
+     width="300" height="180"
+     xmlns="http://www.w3.org/2000/svg">
+    <g key="frame">
+        <rect x="0" y="0" height="200" width="300" stroke="grey" fill="#FFFEB8" stroke-width="2" />
+        <g class="card-icon">
+            <circle cx="260" cy="35" r="20px" stroke="grey" fill="none" stroke-width="3" />
+            <line x1="240" y1="35" x2="215" y2="35" stroke="grey" stroke-width="4" />    
+        </g>
+    </g>
+</svg>

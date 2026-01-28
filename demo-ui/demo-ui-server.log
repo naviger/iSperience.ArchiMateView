@@ -1,0 +1,12 @@
+Vite config loaded. CWD: /Users/jakesmith/Documents/GitHub/iSperience.ArchiMateView/demo-ui
+
+  VITE v7.3.1  ready in 71 ms
+
+  ➜  Local:   http://localhost:5138/
+  ➜  Network: use --host to expose
+8:41:32 PM [vite] (client) hmr update /App.tsx
+8:41:32 PM [vite] (client) hmr update /App.css
+8:41:32 PM [vite] (client) hmr update /@fs/Users/jakesmith/Documents/GitHub/iSperience.ArchiMateView/src/components/ArchiMateView/ArchiMateView.tsx
+8:45:22 PM [vite] (client) hmr update /App.css
+8:45:22 PM [vite] (client) hmr update /App.tsx
+8:45:22 PM [vite] (client) hmr update /@fs/Users/jakesmith/Documents/GitHub/iSperience.ArchiMateView/src/components/ArchiMateView/ArchiMateView.tsx

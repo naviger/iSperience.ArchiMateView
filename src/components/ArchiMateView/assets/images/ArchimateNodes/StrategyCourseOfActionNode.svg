@@ -1,0 +1,14 @@
+<svg version="1.1"
+    width="300" height="180"
+    xmlns="http://www.w3.org/2000/svg">
+    <g key="frame">
+    <path class="node" d="M20 0 H280 Q300 0 300 20 V160 Q300 180 280 180 H20 Q0 180 0 160 V20 Q0 0 20 0" fill="#F5DEAA" stroke="grey" />
+        <g class="card-icon">
+            <circle cx="270" cy="30" r="15" fill="none" stroke="grey" stroke-width="2" />
+            <circle cx="270" cy="30" r="10" fill="none" stroke="grey" stroke-width="2" />
+            <circle cx="270" cy="30" r="5" fill="grey" stroke-width="2" stroke="grey" />
+            <path fill="black" stroke="grey" stroke-width="0" d="M247 35 l 10 3 l -3 10 l -7 -13" />
+            <path fill="none" stroke="black" stroke-width="2" d="M245 53 a 10 10 90 0 1 5 -12" />
+        </g>  
+    </g>
+</svg>

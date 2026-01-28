@@ -1,0 +1,9 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="50" height="40" viewBox="225 15 50 40">
+  <g class="card-icon">
+    <circle r="6" cx="240" cy="20" fill="grey"></circle>
+    <circle r="6" cx="270" cy="20" fill="grey"></circle>
+    <circle r="6" cx="230" cy="50" fill="grey"></circle>
+    <circle r="6" cx="260" cy="50" fill="grey"></circle>
+    <polyline points="240 20 270 20 260 50 230 50 240 20" fill="none" stroke="grey" stroke-width="2" />
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="245 10 40 50">
+  <g class="card-icon">
+            <circle cx="270" cy="30" r="15" fill="none" stroke="grey" stroke-width="2" />
+            <circle cx="270" cy="30" r="10" fill="none" stroke="grey" stroke-width="2" />
+            <circle cx="270" cy="30" r="5" fill="grey" stroke-width="2" stroke="grey" />
+            <path fill="black" stroke="grey" stroke-width="0" d="M247 35 l 10 3 l -3 10 l -7 -13" />
+            <path fill="none" stroke="black" stroke-width="2" d="M245 53 a 10 10 90 0 1 5 -12" />
+        </g>
+</svg>

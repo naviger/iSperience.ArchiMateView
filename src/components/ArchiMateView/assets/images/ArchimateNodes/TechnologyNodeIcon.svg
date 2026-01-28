@@ -1,0 +1,7 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="48" height="56" viewBox="235 17 48 56">
+  <g class="card-icon">
+    <rect x="240" y="30" width="30" height="30" stroke="grey" fill="none" />
+    <path d="M240 30 l8 -8 h30 l -8 8 h-30" stroke="grey" fill="none" />
+    <path d="M270 30 l8 -8 v30 l -8 8 v-30" stroke="grey" fill="none" />
+  </g>
+</svg>

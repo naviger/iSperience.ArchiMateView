@@ -1,0 +1,7 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="65" height="52" viewBox="206 15 65 52">
+  <g class="card-icon">
+    <ellipse cx="216" cy="62" rx="3" ry="3" fill="none" stroke="grey" stroke-width="2" /> 
+    <ellipse cx="222" cy="53" rx="5" ry="5" fill="none" stroke="grey" stroke-width="2" /> 
+    <path fill="none" stroke="grey" stroke-width="2" d="M230 20 a8, 8 0 0,1 10, 0 a18, 18 0 0,1 16, 0 a10, 8 0 0,1 10, 10 a12, 18 0 0,1 -4, 6 a12, 8 0 0,1 -14, 10 a18, 16 0 0,1 -24, -4 a4, 4 0 0,1 -4, -12 a6, 4 0 0,1 12, -10" />
+  </g>
+</svg>

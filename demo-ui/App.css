@@ -1,0 +1,28 @@
+.demo-ui-layout {
+  display: flex;
+  height: 100vh;
+}
+
+.demo-ui-layout > .Sidebar {
+  flex: 0 0 250px;
+  min-width: 200px;
+  background: #f4f4f4;
+  border-right: 1px solid #ddd;
+}
+
+.demo-ui-content {
+  flex: 1 1 auto;
+  padding: 24px;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.archimate-view {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+}

@@ -1,0 +1,15 @@
+<svg version="2.0"
+  width="300" height="180"
+  xmlns="http://www.w3.org/2000/svg">
+    <g key="frame">
+      <path d="M0 15 l 15 -15 h 270 l 15 15 v 150 l -15 15 h -270 l -15 -15 v -150" fill="#CCCCFF" stroke="grey" />
+      <g class="card-icon">
+        <circle cx="270" cy="30" r="15" fill="none" stroke-width="2" stroke="grey" />
+        <circle cx="270" cy="30" r="3" fill="grey" stroke-width="2" stroke="grey" />
+        <line x1="270" y1="10" x2="270" y2="50" stroke-width="2" stroke="grey" />
+        <line x1="285" y1="16" x2="255" y2="44" stroke-width="2" stroke="grey" />
+        <line x1="250" y1="30" x2="290" y2="30" stroke-width="2" stroke="grey" />
+        <line x1="285" y1="44" x2="255" y2="16" stroke-width="2" stroke="grey" />
+      </g>
+    </g>
+</svg>

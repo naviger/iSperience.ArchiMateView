@@ -1,0 +1,9 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="68" height="35" viewBox="225 15 68 35">
+  <g class="card-icon">
+    <rect x="278" y="30" height="10" width="10" rx="2"  fill="#F5DEAA" stroke="grey" stroke-width="2" />
+    <rect x="230" y="20" height="30" width="50" rx="4"  fill="#F5DEAA" stroke="grey" stroke-width="2" />
+    <line x1="240" y1="25" x2="240" y2="45" fill="none" stroke="grey" stroke-width="2" />
+    <line x1="247" y1="25" x2="247" y2="45" fill="none" stroke="grey" stroke-width="2" />
+    <line x1="254" y1="25" x2="254" y2="45" fill="none" stroke="grey" stroke-width="2" />
+  </g>
+</svg>
